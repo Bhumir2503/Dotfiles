@@ -5,14 +5,3 @@
 # Terminal tools
 brew "starship"
 brew "zoxide"
-brew "proton-pass-cli"
-brew "nvm"
-
-
-# Mac Apps (Casks)
-cask "google-chrome"
-cask "figma"
-cask "ghostty"
-cask "whatsapp"
-cask "sf-symbols"
-cask "docker"

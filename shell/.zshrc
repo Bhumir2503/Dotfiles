@@ -1,29 +1,20 @@
 # ==========================================
-# .zshrc - Master Configuration Loader
+# .zshrc
 # ==========================================
 
-# Where my dotfiles are
-export DOTFILES="$HOME/.dotfiles"
-
-# Load all configuration files in order
-source "$DOTFILES/shell/env.zsh"
-source "$DOTFILES/shell/aliases.zsh"
-source "$DOTFILES/shell/plugins.zsh"
-
-# Load local secrets if the file exists (Ignored by Git)
-if [[ -f ~/.zshrc.local ]]; then
-    source ~/.zshrc.local
-fi
-
-# --- Google Cloud SDK ---
-if [ -d "$(brew --prefix)/share/google-cloud-sdk" ]; then
-  source "$(brew --prefix)/share/google-cloud-sdk/path.zsh.inc"
-  source "$(brew --prefix)/share/google-cloud-sdk/completion.zsh.inc"
-fi
-
-# --- NVM ---
-export NVM_DIR="$HOME/.nvm"
-[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
-[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
-
+export LANG=en_US.UTF-8
 export TERM=xterm-256color
+
+# Homebrew
+if [[ -d /opt/homebrew ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+fi
+
+# User-installed tools (uv, claude)
+export PATH="$HOME/.local/bin:$PATH"
+
+# Starship prompt (Catppuccin Latte Powerline)
+eval "$(starship init zsh)"
+
+# Zoxide (smart cd)
+eval "$(zoxide init zsh)"
