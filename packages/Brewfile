@@ -5,3 +5,11 @@
 # Terminal tools
 brew "starship"
 brew "zoxide"
+brew "fzf"
+brew "eza"
+brew "bat"
+brew "gh"
+
+# Zsh plugins
+brew "zsh-autosuggestions"
+brew "zsh-syntax-highlighting"

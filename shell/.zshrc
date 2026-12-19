@@ -18,3 +18,10 @@ eval "$(starship init zsh)"
 
 # Zoxide (smart cd)
 eval "$(zoxide init zsh)"
+
+# fzf key bindings (Ctrl-R history, Ctrl-T files) and completion
+source <(fzf --zsh)
+
+# Zsh plugins (syntax highlighting must be loaded last)
+source "$HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
+source "$HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
