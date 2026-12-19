@@ -8,7 +8,7 @@ font-family = JetBrains Mono
 font-size = 14
 
 # Theme (run `ghostty +list-themes` to browse)
-theme = Catppuccin Macchiato
+theme = Catppuccin Latte
 
 # Keybinds
 keybind = cmd+enter=toggle_fullscreen

@@ -4,7 +4,6 @@
 
 # Terminal tools
 brew "starship"
-brew "xcodesorg/made/xcodes"
 brew "zoxide"
 brew "proton-pass-cli"
 brew "nvm"
@@ -14,8 +13,6 @@ brew "nvm"
 cask "google-chrome"
 cask "figma"
 cask "ghostty"
-cask "antigravity-ide"
 cask "whatsapp"
 cask "sf-symbols"
-cask "gcloud-cli"
 cask "docker"

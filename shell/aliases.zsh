@@ -21,24 +21,12 @@ alias sshflush="ssh-add -D"
 alias sshconf="nano ~/.ssh/config"
 alias sshtest="ssh -v"
 
-# --- Proton Pass (CLI) ---
-alias proton-pass="open -a 'Proton Pass.app'"
-
-# --- Proton Pass Shortcuts ---
-alias plock="pass-cli session lock"
-alias punlock="pass-cli session unlock && pass-cli ssh-agent load --vault-name 'Dev'"
-alias prefresh="pass-cli ssh-agent load --vault-name 'Dev'"
-alias pstatus="pass-cli info"
-
 # --- Utilities ---
 # Home
 alias home="cd ~"
 
 # Reload shell
 alias reload="source ~/.zshrc && echo 'Shell reloaded!'"
-
-# Launch Antigravity IDE
-alias code='open -a "Antigravity IDE"'
 
 # Launch the XCode IDE
 alias xcode="open -a Xcode ."

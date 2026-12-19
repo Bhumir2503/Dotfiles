@@ -27,6 +27,3 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
 
 export TERM=xterm-256color
-
-# Automatically clear RAM when the terminal exits
-trap "ssh-add -D" EXIT
